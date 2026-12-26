@@ -1,0 +1,75 @@
+Month,Source,Account,Group,Service,CostCentre,BilledCost,EffectiveCost
+2026-10,Azure,prod-apps,rg-passes-prod,Azure App Service,CC-210,2140.55,2140.55
+2026-10,Azure,prod-apps,rg-passes-prod,Azure SQL Database,CC-210,1822.10,1822.10
+2026-10,Azure,prod-apps,rg-passes-prod,Storage,CC-210,212.40,212.40
+2026-10,Azure,prod-apps,rg-shop-prod,Azure App Service,CC-220,2310.00,2310.00
+2026-10,Azure,prod-apps,rg-shop-prod,Azure SQL Database,CC-220,1404.90,1404.90
+2026-10,Azure,prod-apps,rg-shop-cdn,Content Delivery Network,CC-220,518.22,518.22
+2026-10,Azure,prod-apps,rg-hotel-pms,Virtual Machines,CC-410,0.00,2475.00
+2026-10,Azure,prod-apps,rg-hotel-pms,Azure SQL Database,CC-410,1210.75,1210.75
+2026-10,Azure,prod-apps,rg-hotel-booking,Azure App Service,CC-410,840.35,840.35
+2026-10,Azure,prod-apps,rg-school-planner,Azure App Service,CC-310,604.18,604.18
+2026-10,Azure,prod-apps,rg-hire-stock,Azure App Service,CC-230,688.40,688.40
+2026-10,Azure,prod-apps,rg-hire-stock,Azure SQL Database,CC-230,402.15,402.15
+2026-10,Azure,prod-apps,rg-pos-restaurants,Virtual Machines,CC-420,0.00,1318.60
+2026-10,Azure,prod-apps,rg-lift-telemetry,Event Hubs,CC-120,402.80,402.80
+2026-10,Azure,prod-apps,rg-lift-telemetry,Virtual Machines,CC-120,0.00,890.00
+2026-10,Azure,prod-apps,rg-snow-cameras,Storage,CC-110,310.44,310.44
+2026-10,Azure,prod-apps,rg-snow-cameras,Virtual Machines,CC-110,0.00,640.00
+2026-10,Azure,prod-apps,rg-summer-bookings,Azure App Service,CC-330,412.30,412.30
+2026-10,Azure,prod-apps,rg-summer-bookings,Azure SQL Database,CC-330,236.10,236.10
+2026-10,Azure,prod-data,rg-lakehouse,Azure Databricks,,5120.35,5120.35
+2026-10,Azure,prod-data,rg-lakehouse,Storage,,988.12,988.12
+2026-10,Azure,prod-data,rg-finance-reporting,Azure SQL Database,CC-610,1120.00,1120.00
+2026-10,Azure,prod-data,rg-finance-reporting,Power BI Embedded,,655.00,655.00
+2026-10,Azure,platform,rg-hub-network,Virtual Network,CC-900,1480.22,1480.22
+2026-10,Azure,platform,rg-hub-network,Azure Firewall,CC-900,1140.00,1140.00
+2026-10,Azure,platform,rg-monitoring,Azure Monitor,CC-900,2215.60,2215.60
+2026-10,Azure,platform,rg-aks-shared,Azure Kubernetes Service,CC-900,4180.00,4180.00
+2026-10,Azure,platform,rg-backup,Azure Backup,CC-900,2904.75,2904.75
+2026-10,Azure,platform,rg-identity,Virtual Machines,CC-900,0.00,744.00
+2026-10,Azure,dev-test,rg-dev-passes,Virtual Machines,,604.30,604.30
+2026-10,Azure,dev-test,rg-dev-shop,Azure App Service,,318.75,318.75
+2026-10,Azure,dev-test,rg-sandbox-01,Virtual Machines,,188.40,188.40
+2026-10,Azure,dev-test,rg-sandbox-02,Virtual Machines,,96.02,96.02
+2026-10,Azure,marketing-web,rg-campaign-site,Azure App Service,CC-510,918.40,918.40
+2026-10,Azure,marketing-web,rg-campaign-site,Storage,CC-510,140.05,140.05
+2026-10,Azure,marketing-web,rg-old-landing,Azure App Service,,74.10,74.10
+2026-10,Azure,platform,,Azure Reservations,,6067.60,0.00
+2026-11,Azure,prod-apps,rg-passes-prod,Azure App Service,CC-210,3980.20,3980.20
+2026-11,Azure,prod-apps,rg-passes-prod,Azure SQL Database,CC-210,3164.75,3164.75
+2026-11,Azure,prod-apps,rg-passes-prod,Storage,CC-210,388.16,388.16
+2026-11,Azure,prod-apps,rg-shop-prod,Azure App Service,CC-220,2655.30,2655.30
+2026-11,Azure,prod-apps,rg-shop-prod,Azure SQL Database,CC-220,1533.05,1533.05
+2026-11,Azure,prod-apps,rg-shop-cdn,Content Delivery Network,CC-220,702.64,702.64
+2026-11,Azure,prod-apps,rg-hotel-pms,Virtual Machines,CC-410,0.00,2475.00
+2026-11,Azure,prod-apps,rg-hotel-pms,Azure SQL Database,CC-410,1236.40,1236.40
+2026-11,Azure,prod-apps,rg-hotel-booking,Azure App Service,CC-410,1905.80,1905.80
+2026-11,Azure,prod-apps,rg-school-planner,Azure App Service,CC-310,731.92,731.92
+2026-11,Azure,prod-apps,rg-hire-stock,Azure App Service,CC-230,812.35,812.35
+2026-11,Azure,prod-apps,rg-hire-stock,Azure SQL Database,CC-230,431.90,431.90
+2026-11,Azure,prod-apps,rg-pos-restaurants,Virtual Machines,CC-420,0.00,1342.25
+2026-11,Azure,prod-apps,rg-lift-telemetry,Event Hubs,CC-120,633.15,633.15
+2026-11,Azure,prod-apps,rg-lift-telemetry,Virtual Machines,CC-120,0.00,890.00
+2026-11,Azure,prod-apps,rg-snow-cameras,Storage,CC-110,987.02,987.02
+2026-11,Azure,prod-apps,rg-snow-cameras,Virtual Machines,CC-110,0.00,640.00
+2026-11,Azure,prod-apps,rg-summer-bookings,Azure App Service,CC-330,398.75,398.75
+2026-11,Azure,prod-apps,rg-summer-bookings,Azure SQL Database,CC-330,236.10,236.10
+2026-11,Azure,prod-data,rg-lakehouse,Azure Databricks,,6480.90,6480.90
+2026-11,Azure,prod-data,rg-lakehouse,Storage,,1077.48,1077.48
+2026-11,Azure,prod-data,rg-finance-reporting,Azure SQL Database,CC-610,1120.00,1120.00
+2026-11,Azure,prod-data,rg-finance-reporting,Power BI Embedded,,655.00,655.00
+2026-11,Azure,platform,rg-hub-network,Virtual Network,CC-900,1512.70,1512.70
+2026-11,Azure,platform,rg-hub-network,Azure Firewall,CC-900,1140.00,1140.00
+2026-11,Azure,platform,rg-monitoring,Azure Monitor,CC-900,3120.45,3120.45
+2026-11,Azure,platform,rg-aks-shared,Azure Kubernetes Service,CC-900,4410.35,4410.35
+2026-11,Azure,platform,rg-backup,Azure Backup,CC-900,3088.20,3088.20
+2026-11,Azure,platform,rg-identity,Virtual Machines,CC-900,0.00,744.00
+2026-11,Azure,dev-test,rg-dev-passes,Virtual Machines,,612.85,612.85
+2026-11,Azure,dev-test,rg-dev-shop,Azure App Service,,344.20,344.20
+2026-11,Azure,dev-test,rg-sandbox-01,Virtual Machines,,201.15,201.15
+2026-11,Azure,dev-test,rg-sandbox-02,Virtual Machines,,88.37,88.37
+2026-11,Azure,marketing-web,rg-campaign-site,Azure App Service,CC-510,1512.66,1512.66
+2026-11,Azure,marketing-web,rg-campaign-site,Storage,CC-510,233.90,233.90
+2026-11,Azure,marketing-web,rg-old-landing,Azure App Service,,74.10,74.10
+2026-11,Azure,platform,,Azure Reservations,,6091.25,0.00

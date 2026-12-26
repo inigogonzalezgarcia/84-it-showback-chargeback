@@ -1,0 +1,4 @@
+Reference,CostCentre,Month,Amount,Opened,Status,Reason
+D-014,CC-510,2026-10,236.06,2026-11-12,Open,Kubernetes share for a site that moved to App Service in July
+D-015,CC-420,2026-10,122.50,2026-11-13,Agreed,Seasonal licences counted twice
+D-016,CC-120,2026-11,96.00,2026-12-15,Open,Test sensors sending logs at full rate

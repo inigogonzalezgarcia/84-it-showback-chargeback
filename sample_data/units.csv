@@ -1,0 +1,11 @@
+Unit,CostCentre,Month,Quantity
+pass sold,CC-210,2026-10,14200
+pass sold,CC-210,2026-11,38900
+order,CC-220,2026-10,9100
+order,CC-220,2026-11,11800
+booking,CC-410,2026-10,5200
+booking,CC-410,2026-11,5350
+lesson,CC-310,2026-10,1900
+lesson,CC-310,2026-11,2600
+table bill,CC-420,2026-10,20400
+table bill,CC-420,2026-11,21900

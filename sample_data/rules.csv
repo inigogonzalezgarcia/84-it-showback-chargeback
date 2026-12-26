@@ -1,0 +1,9 @@
+Rule,Account,Group,Service,Method,Target
+Network and firewall,platform,rg-hub-network,*,shared,People
+Monitoring and logs,platform,rg-monitoring,*,shared,Log volume (GB)
+Kubernetes platform,platform,rg-aks-shared,*,shared,CPU hours
+Backup,platform,rg-backup,*,shared,Protected data (GB)
+Development of passes,dev-test,rg-dev-passes,*,direct,CC-210
+Development of the shop,dev-test,rg-dev-shop,*,direct,CC-220
+Finance reports,prod-data,rg-finance-*,*,direct,CC-610
+Old intranet,prod-apps,rg-intranet,*,direct,CC-620

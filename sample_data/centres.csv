@@ -1,0 +1,14 @@
+CostCentre,Name,Manager,Status,People,MonthlyBudget
+CC-110,Mountain operations,Head of mountain,Open,210,6500
+CC-120,Lifts and maintenance,Head of lifts,Open,95,5200
+CC-210,Ticketing and passes,Head of ticketing,Open,40,10500
+CC-220,Online shop,E-commerce manager,Open,18,9000
+CC-310,Ski school,Head of ski school,Open,120,3600
+CC-320,Equipment hire,Rental manager,Open,60,4000
+CC-330,Summer activities,,Closed,0,
+CC-410,Hotels,Hotel director,Open,160,11000
+CC-420,Restaurants,Food and drink manager,Open,130,4600
+CC-510,Marketing,Head of marketing,Open,22,6000
+CC-610,Finance,Finance director,Open,26,5200
+CC-620,People team,People director,Open,14,2200
+CC-900,IT,Head of IT,Open,31,12500
